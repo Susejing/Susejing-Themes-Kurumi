@@ -1,0 +1,153 @@
+{
+  "apiVersion": 26,
+  "name": "Susejing Themes - Kurumi",
+  "version": "1.0.0",
+  "description": "Elegant dedicated themes for Kurumi Tokisaki (Date A Live) - Part 1. Red & black gothic aesthetic with clock motifs.",
+  "author": "Susejing",
+  "themes": [
+    {
+      "id": "kurumi-classic-night",
+      "name": "Kurumi • Classic Night",
+      "colors": {
+        "accent": "#C41E3A",
+        "onAccent": "#FFFFFF",
+        "surface": "#0F0A0A",
+        "onSurface": "#F5E6E8",
+        "surfaceVariant": "#1A1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/47.webp",
+          "fit": "top",
+          "dim": 0.72
+        }
+      }
+    },
+    {
+      "id": "kurumi-moonlight",
+      "name": "Kurumi • Moonlight Balcony",
+      "colors": {
+        "accent": "#E63946",
+        "onAccent": "#FFFFFF",
+        "surface": "#0A0A12",
+        "onSurface": "#F0E6EB",
+        "surfaceVariant": "#15151F"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/44.webp",
+          "fit": "top",
+          "dim": 0.68
+        }
+      }
+    },
+    {
+      "id": "kurumi-clock-face",
+      "name": "Kurumi • Clock Face",
+      "colors": {
+        "accent": "#D4A017",
+        "onAccent": "#1A0A00",
+        "surface": "#1A120A",
+        "onSurface": "#F5EDE0",
+        "surfaceVariant": "#2A1F12"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/35.webp",
+          "fit": "top",
+          "dim": 0.65
+        }
+      }
+    },
+    {
+      "id": "kurumi-zafkiel",
+      "name": "Kurumi • Zafkiel Dance",
+      "colors": {
+        "accent": "#C41E3A",
+        "onAccent": "#FFFFFF",
+        "surface": "#120A0A",
+        "onSurface": "#F8E8EA",
+        "surfaceVariant": "#1F1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/19.webp",
+          "fit": "top",
+          "dim": 0.70
+        }
+      }
+    },
+    {
+      "id": "kurumi-cafe",
+      "name": "Kurumi • Iced Tea",
+      "colors": {
+        "accent": "#B22222",
+        "onAccent": "#FFFFFF",
+        "surface": "#0F0A0A",
+        "onSurface": "#F5E6E6",
+        "surfaceVariant": "#1A1212"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/16.webp",
+          "fit": "top",
+          "dim": 0.75
+        }
+      }
+    },
+    {
+      "id": "kurumi-alley",
+      "name": "Kurumi • Alley",
+      "colors": {
+        "accent": "#DC143C",
+        "onAccent": "#FFFFFF",
+        "surface": "#0A0A0A",
+        "onSurface": "#F0E0E5",
+        "surfaceVariant": "#151010"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/15.webp",
+          "fit": "top",
+          "dim": 0.70
+        }
+      }
+    },
+    {
+      "id": "kurumi-rooftop",
+      "name": "Kurumi • Rooftop Moon",
+      "colors": {
+        "accent": "#9B1B30",
+        "onAccent": "#FFFFFF",
+        "surface": "#0A0A14",
+        "onSurface": "#E8E0F0",
+        "surfaceVariant": "#12121F"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/11.webp",
+          "fit": "top",
+          "dim": 0.62
+        }
+      }
+    },
+    {
+      "id": "kurumi-red-moon",
+      "name": "Kurumi • Red Moon Watch",
+      "colors": {
+        "accent": "#8B0000",
+        "onAccent": "#FFEEEE",
+        "surface": "#120808",
+        "onSurface": "#F5E0E0",
+        "surfaceVariant": "#1F1010"
+      },
+      "images": {
+        "background": {
+          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/09.webp",
+          "fit": "top",
+          "dim": 0.68
+        }
+      }
+    }
+  ]
+}
