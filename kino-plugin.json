@@ -1,153 +1,247 @@
 {
+  "id": "susejing-themes-kurumi",
+  "name": "Susejing Kurumi Part 1",
+  "version": "1.1.0",
   "apiVersion": 26,
-  "name": "Susejing Themes - Kurumi",
-  "version": "1.0.0",
-  "description": "Elegant dedicated themes for Kurumi Tokisaki (Date A Live) - Part 1. Red & black gothic aesthetic with clock motifs.",
+  "entry": "plugin.js",
+  "description": "Temas elegantes dedicados a Kurumi Tokisaki (Date A Live) - Parte 1. Estetica gotica roja y negra con motivos de reloj.",
   "author": "Susejing",
-  "themes": [
+  "homepage": "https://github.com/Susejing/Susejing-Themes-Kurumi",
+  "hosts": [],
+  "categories": ["themes"],
+  "capabilities": ["screen"],
+  "screen": {
+    "label": "Susejing Kurumi 1",
+    "labelEn": "Susejing Kurumi 1",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": ["menu", "settings"]
+  },
+  "appThemes": [
     {
       "id": "kurumi-classic-night",
-      "name": "Kurumi • Classic Night",
+      "name": {"es": "Kurumi • Classic Night", "en": "Kurumi • Classic Night"},
       "colors": {
         "accent": "#C41E3A",
         "onAccent": "#FFFFFF",
-        "surface": "#0F0A0A",
-        "onSurface": "#F5E6E8",
-        "surfaceVariant": "#1A1212"
+        "background": "#0F0A0A",
+        "surface": "#1A1212",
+        "surfaceHigh": "#2A1A1A",
+        "railPanel": "#120C0C",
+        "textPrimary": "#F5E6E8",
+        "textSecondary": "#C4A0A8",
+        "focus": "#E63946",
+        "onFocus": "#1A0508",
+        "outline": "#3F1D24",
+        "border": "#4C1D25"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/47.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-classic-night",
           "fit": "top",
           "dim": 0.72
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-classic-night",
+          "path": "47.webp",
+          "sha256": "6195b9419ebc3af636fd7a8504310bba1aff96676db943fbed5eb26b9a836801",
+          "bytes": 127240
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-moonlight",
-      "name": "Kurumi • Moonlight Balcony",
+      "name": {"es": "Kurumi • Moonlight Balcony", "en": "Kurumi • Moonlight Balcony"},
       "colors": {
         "accent": "#E63946",
         "onAccent": "#FFFFFF",
-        "surface": "#0A0A12",
-        "onSurface": "#F0E6EB",
-        "surfaceVariant": "#15151F"
+        "background": "#0A0A12",
+        "surface": "#15151F",
+        "textPrimary": "#F0E6EB",
+        "textSecondary": "#A890A0"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/44.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-moonlight",
           "fit": "top",
           "dim": 0.68
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-moonlight",
+          "path": "44.webp",
+          "sha256": "c7edba92099cba6d10903fb67a60fee6ce4f6aa79396f07f58342967bc68194e",
+          "bytes": 128816
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-clock-face",
-      "name": "Kurumi • Clock Face",
+      "name": {"es": "Kurumi • Clock Face", "en": "Kurumi • Clock Face"},
       "colors": {
         "accent": "#D4A017",
         "onAccent": "#1A0A00",
-        "surface": "#1A120A",
-        "onSurface": "#F5EDE0",
-        "surfaceVariant": "#2A1F12"
+        "background": "#1A120A",
+        "surface": "#2A1F12",
+        "textPrimary": "#F5EDE0",
+        "textSecondary": "#C4B090"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/35.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-clock-face",
           "fit": "top",
           "dim": 0.65
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-clock-face",
+          "path": "35.webp",
+          "sha256": "a5eb71f69b4c1b4da6a5a573937b86be754ca465e56874605d9134cd6560a3ad",
+          "bytes": 84172
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-zafkiel",
-      "name": "Kurumi • Zafkiel Dance",
+      "name": {"es": "Kurumi • Zafkiel Dance", "en": "Kurumi • Zafkiel Dance"},
       "colors": {
         "accent": "#C41E3A",
         "onAccent": "#FFFFFF",
-        "surface": "#120A0A",
-        "onSurface": "#F8E8EA",
-        "surfaceVariant": "#1F1212"
+        "background": "#120A0A",
+        "surface": "#1F1212",
+        "textPrimary": "#F8E8EA"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/19.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-zafkiel",
           "fit": "top",
           "dim": 0.70
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-zafkiel",
+          "path": "19.webp",
+          "sha256": "2f4556eb8a5451becf568e89e85751e89f24348716afb4ab39a142a10e54bd18",
+          "bytes": 89924
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-cafe",
-      "name": "Kurumi • Iced Tea",
+      "name": {"es": "Kurumi • Iced Tea", "en": "Kurumi • Iced Tea"},
       "colors": {
         "accent": "#B22222",
         "onAccent": "#FFFFFF",
-        "surface": "#0F0A0A",
-        "onSurface": "#F5E6E6",
-        "surfaceVariant": "#1A1212"
+        "background": "#0F0A0A",
+        "surface": "#1A1212",
+        "textPrimary": "#F5E6E6"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/16.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-cafe",
           "fit": "top",
           "dim": 0.75
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-cafe",
+          "path": "16.webp",
+          "sha256": "d3189025339d1166e623d16c396f6dbf8708de627b1d3cea27f21c47d3c036b3",
+          "bytes": 120500
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-alley",
-      "name": "Kurumi • Alley",
+      "name": {"es": "Kurumi • Alley", "en": "Kurumi • Alley"},
       "colors": {
         "accent": "#DC143C",
         "onAccent": "#FFFFFF",
-        "surface": "#0A0A0A",
-        "onSurface": "#F0E0E5",
-        "surfaceVariant": "#151010"
+        "background": "#0A0A0A",
+        "surface": "#151010",
+        "textPrimary": "#F0E0E5"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/15.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-alley",
           "fit": "top",
           "dim": 0.70
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-alley",
+          "path": "15.webp",
+          "sha256": "985408ec30f20c7190e6c389e04dea4c2434aa6ea56f243105beaf456f7f41c4",
+          "bytes": 191890
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-rooftop",
-      "name": "Kurumi • Rooftop Moon",
+      "name": {"es": "Kurumi • Rooftop Moon", "en": "Kurumi • Rooftop Moon"},
       "colors": {
         "accent": "#9B1B30",
         "onAccent": "#FFFFFF",
-        "surface": "#0A0A14",
-        "onSurface": "#E8E0F0",
-        "surfaceVariant": "#12121F"
+        "background": "#0A0A14",
+        "surface": "#12121F",
+        "textPrimary": "#E8E0F0"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/11.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-rooftop",
           "fit": "top",
           "dim": 0.62
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-rooftop",
+          "path": "11.webp",
+          "sha256": "8ed5dd8e333c10e77be1765b8f65f4f2cb7ffaec7247c2a2332e7a89f65a6e06",
+          "bytes": 145138
+        }
+      ],
+      "adjustable": {"background": true}
     },
     {
       "id": "kurumi-red-moon",
-      "name": "Kurumi • Red Moon Watch",
+      "name": {"es": "Kurumi • Red Moon Watch", "en": "Kurumi • Red Moon Watch"},
       "colors": {
         "accent": "#8B0000",
         "onAccent": "#FFEEEE",
-        "surface": "#120808",
-        "onSurface": "#F5E0E0",
-        "surfaceVariant": "#1F1010"
+        "background": "#120808",
+        "surface": "#1F1010",
+        "textPrimary": "#F5E0E0"
       },
-      "images": {
-        "background": {
-          "asset": "https://raw.githubusercontent.com/Susejing/Susejing-Themes-Kurumi/main/09.webp",
+      "background": {
+        "image": {
+          "asset": "kurumi-red-moon",
           "fit": "top",
           "dim": 0.68
         }
-      }
+      },
+      "assets": [
+        {
+          "id": "kurumi-red-moon",
+          "path": "09.webp",
+          "sha256": "9370997c55a4717f2416dd1e2f94575a57f6a360bb29a5c420221c07e06bb397",
+          "bytes": 166174
+        }
+      ],
+      "adjustable": {"background": true}
     }
   ]
 }
