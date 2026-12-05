@@ -1,7 +1,7 @@
 {
   "id": "susejing-themes-kurumi",
   "name": "Susejing Kurumi Part 1",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "description": "Temas elegantes dedicados a Kurumi Tokisaki (Date A Live) - Parte 1. Estetica gotica roja y negra con motivos de reloj.",
@@ -497,8 +497,8 @@
     "screen"
   ],
   "screen": {
-    "label": "Susejing Kurumi Part 1",
-    "labelEn": "Susejing Kurumi Part 1",
+    "label": "Kurumi Parte 1",
+    "labelEn": "Kurumi Parte 1",
     "icon": "palette",
     "menuOpens": "screen",
     "opensFrom": [
